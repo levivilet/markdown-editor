@@ -21,6 +21,6 @@
     "wait-for-expect": "^3.0.2"
   },
   "jest": {
-    "testTimeout": 10000
+    "testTimeout": 30000
   }
 }

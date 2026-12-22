@@ -7,7 +7,8 @@ on:
 jobs:
   release:
     name: Test
-    runs-on: ${{ matrix.os }}
+    # GitHub retired macos-14; keep the matrix job name.
+    runs-on: ${{ matrix.os == 'macos-14' && 'macos-15' || matrix.os }}
     strategy:
       matrix:
         os: [ubuntu-22.04, macos-14, windows-2022]

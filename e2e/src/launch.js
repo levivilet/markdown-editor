@@ -34,6 +34,7 @@ const main = async () => {
   await expect(input).toHaveText("# hello markdown");
 
   const output = window.locator("#Output");
+  await expect(output).toHaveText("hello markdown");
   expect(await output.innerHTML()).toBe(
     `<h1 id="hello-markdown">hello markdown</h1>
 `
